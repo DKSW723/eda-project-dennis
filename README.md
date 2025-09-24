@@ -9,7 +9,7 @@ This repository contains a comprehensive Exploratory Data Analysis (EDA) of King
 ## Business Context
 
 **Client**: Charles Christensen, Real Estate Investor  
-**Objective**: Develop evidence-based investment strategies for renovating and selling historical properties  
+**Objective**:
 **Market**: King County, Washington (May 2014 - May 2015)  
 **Dataset Size**: 21,597 property transactions
 
