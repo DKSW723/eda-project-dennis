@@ -1,7 +1,25 @@
-[![Shipping files](https://github.com/neuefische/ds-eda-project-template/actions/workflows/workflow-03.yml/badge.svg?branch=main&event=workflow_dispatch)](https://github.com/neuefische/ds-eda-project-template/actions/workflows/workflow-03.yml)
-# ds-project-template
+# ds-project-eda - King County Real Estate Investment Analysis
 
-Template for creating ds simple projects
+
+## Project Overview
+
+This repository contains a comprehensive Exploratory Data Analysis (EDA) of King County house sales data to develop data-driven investment strategies for real estate investor Charles Christensen
+. The analysis investigates three key investment hypotheses using fundamental EDA techniques to identify profitable opportunities in the historical house renovation market.
+
+## Business Context
+
+**Client**: Charles Christensen, Real Estate Investor  
+**Objective**: Develop evidence-based investment strategies for renovating and selling historical properties  
+**Market**: King County, Washington (May 2014 - May 2015)  
+**Dataset Size**: 21,597 property transactions
+
+## Research Questions
+
+This project investigates three core hypotheses:
+
+1. **Location Impact**: The return on investment (ROI) of a property is significantly influenced by its geographic position (location), such that properties situated in more favorable locations generate higher ROI than those in less advantageous positions.
+2. **Renovation Impact**: The return on investment (ROI) of a property is positively correlated with the extent and quality of its renovations, meaning that properties that undergo more extensive or higher‑quality renovations tend to achieve higher ROI than properties with little or no renovation.
+3. **Timing Impact**: The timing of a property’s sale has a measurable impact on its return on investment (ROI).
 
 ## Requirements
 
